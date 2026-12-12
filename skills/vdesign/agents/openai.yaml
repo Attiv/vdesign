@@ -1,0 +1,4 @@
+interface:
+  display_name: "vdesign"
+  short_description: "以 OneClip 的圆润极简风格设计和审查 Mac、iOS、Android 与 Web 界面"
+  default_prompt: "用 $vdesign 审查当前界面，区分跨平台风格问题和本平台交互问题，先不改代码。"
