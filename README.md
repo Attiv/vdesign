@@ -4,7 +4,13 @@ vdesign 根据项目现有功能、用户角色和业务流程，为 macOS、iOS
 
 例如，运营人员找海报时需要认图，客服排查设备时需要逐行对照状态。两页可以共用品牌与组件，分别采用封面网格和设备表格。OneClip 圆润极简保留为可选风格。
 
-设计方向未定时，vdesign 会用同一任务比较可行方案，说明推荐理由和代价。需要效果图时，可以指定界面语言、交付格式和想看的场景。项目已有 Graphify 图谱时可以借助它定位业务流程，单独使用技能无需安装 Graphify。
+## 2.0 · 先看关键屏，再决定怎么做
+
+- **方向未定的新设计与整体改版**：用同一视口、同一组脱敏数据做两份关键屏效果图或可渲染原型。比较构图、视觉焦点与操作路径，不把换色或明暗主题当作两个方案。
+- **方向已定**：只细化该方向，给出可落地的字体、语义色、间距、边界和交互状态。允许实施时先做关键屏，再对照定稿复验。
+- **只做审查或小修**：聚焦指定问题，不强制双稿。只要方案时不动产品代码。明确要求直接做时按项目的确认规则推进。
+
+可指定界面语言、交付格式和想看的场景。没有渲染条件时会说明限制，不把文字说明当成已验证的效果图。项目已有 Graphify 图谱时可以借助它定位业务流程，单独使用技能无需安装 Graphify。
 
 ## 使用 Skill
 
@@ -27,15 +33,17 @@ if [ -f ~/.agents/skills/vdesign/SKILL.md ] && [ ! -e ~/.claude/skills/vdesign ]
 fi
 ```
 
+上述命令只适用于首次安装。升级时先备份并比较现有自定义内容，再同步整个技能目录（包括新增的参考文件）。如果安装位置是符号链接，请更新它指向的共享目录。
+
 打开新会话试用
 
-- `用 $vdesign 根据仓库重新设计节目发布流程，比较两种方案。给推荐方案出英文效果图，用中文解释取舍，先不改代码。`
+- `用 $vdesign 重新设计节目发布页，用相同数据出两版英文高保真原型，中文解释取舍，等我选定后再改代码。`
 - `用 $vdesign 审查设置页，指出影响操作的问题，先不要改代码。`
 - `/vdesign 把这个工具的界面适配到手机，沿用 OneClip 风格，保留现有业务逻辑。`
 
 ## 设计参考
 
-[共用规范](skills/vdesign/references/foundation.md) · [macOS](skills/vdesign/references/macos.md) · [iOS / iPadOS](skills/vdesign/references/ios.md) · [Android](skills/vdesign/references/android.md) · [Web](skills/vdesign/references/web.md)
+[视觉方向与出稿](skills/vdesign/references/visual-direction.md) · [共用规范](skills/vdesign/references/foundation.md) · [macOS](skills/vdesign/references/macos.md) · [iOS / iPadOS](skills/vdesign/references/ios.md) · [Android](skills/vdesign/references/android.md) · [Web](skills/vdesign/references/web.md)
 
 ## 可选：中文工作流配置
 

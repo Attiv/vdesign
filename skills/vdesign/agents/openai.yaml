@@ -1,4 +1,4 @@
 interface:
   display_name: "vdesign"
-  short_description: "根据项目流程与用户角色设计跨平台界面，比较布局方案并解释取舍"
-  default_prompt: "用 $vdesign 分析当前项目的用户和任务，推荐合适的界面布局与视觉风格，用中文解释取舍，先不改代码。"
+  short_description: "按真实任务设计跨端界面，比较高保真视觉稿，落实组件规范与视觉验收"
+  default_prompt: "用 $vdesign 分析当前项目，为关键页面做两份可比较的高保真视觉稿，用中文推荐一份并说明取舍，先不改产品代码。"
